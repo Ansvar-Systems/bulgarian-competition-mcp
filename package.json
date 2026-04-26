@@ -2,16 +2,40 @@
   "name": "@ansvar/bulgarian-competition-mcp",
   "version": "0.1.0",
   "mcpName": "eu.ansvar/bulgarian-competition-mcp",
-  "description": "CPC (Bulgarian Commission for Protection of Competition) MCP server — competition law decisions, merger control, and sector enforcement",
+  "description": "CPC (Bulgarian Commission for Protection of Competition) MCP server \u2014 competition law decisions, merger control, and sector enforcement",
   "type": "module",
   "main": "dist/src/index.js",
-  "bin": { "bulgarian-competition-mcp": "dist/src/index.js" },
-  "files": ["dist", "server.json"],
-  "engines": { "node": ">=20" },
-  "repository": { "type": "git", "url": "git+https://github.com/Ansvar-Systems/bulgarian-competition-mcp.git" },
-  "bugs": { "url": "https://github.com/Ansvar-Systems/bulgarian-competition-mcp/issues" },
+  "bin": {
+    "bulgarian-competition-mcp": "dist/src/index.js"
+  },
+  "files": [
+    "dist",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ansvar-Systems/bulgarian-competition-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ansvar-Systems/bulgarian-competition-mcp/issues"
+  },
   "homepage": "https://github.com/Ansvar-Systems/bulgarian-competition-mcp#readme",
-  "keywords": ["mcp", "model-context-protocol", "ai", "claude", "cpc-bg", "bulgarian-competition", "antitrust", "merger-control", "bulgaria", "compliance", "ansvar"],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "claude",
+    "cpc-bg",
+    "bulgarian-competition",
+    "antitrust",
+    "merger-control",
+    "bulgaria",
+    "compliance",
+    "ansvar"
+  ],
   "author": "Ansvar Systems AB <hello@ansvar.ai>",
   "license": "Apache-2.0",
   "scripts": {
@@ -19,9 +43,9 @@
     "dev": "tsx src/http-server.ts",
     "start": "node dist/src/http-server.js",
     "seed": "npx tsx scripts/seed-sample.ts",
-    "ingest": "npx tsx scripts/ingest-cpc.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "test:contract": "echo \"No contract tests yet\" && exit 0"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.12",
